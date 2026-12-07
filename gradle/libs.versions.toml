@@ -1,6 +1,9 @@
 [versions]
 agp = "9.2.1"
+credentials = "1.3.0"
+credentialsPlayServicesAuth = "1.3.0"
 datastorePreferences = "1.2.1"
+googleid = "1.1.1"
 kotlin = "2.4.21"
 coreKtx = "1.19.1"
 junit = "4.13.2"
@@ -47,7 +50,7 @@ paperdb = "2.7.2"
 
 
 [libraries]
-androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastorePreferences"}
+androidx-compose-material-icons-extended = { module = "androidx.compose.material:material-icons-extended" }
 paperdb = { group = "io.github.pilgr", name = "paperdb", version.ref = "paperdb" }
 kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -77,11 +80,18 @@ interceptor = { group = "com.squareup.okhttp3", name = "logging-interceptor", ve
 coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "coroutines" }
 coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
 coil = { group = "io.coil-kt", name = "coil-compose", version.ref = "coil" }
+
+
 firebase-bom = { module = "com.google.firebase:firebase-bom", name = "firebase-bom" ,version.ref = "firebase-bom" }
 firebase-messaging = { module = "com.google.firebase:firebase-messaging", name = "firebase-messaging" ,version.ref = "firebase-messaging" }
 firebase-firestore = { module = "com.google.firebase:firebase-firestore", name = "firebase-firestore" ,version.ref = "firebase-firestore" }
-#noinspection LoginCredentials
 play-services-auth = { module = "com.google.android.gms:play-services-auth", name = "play-services-auth" ,version.ref = "play-services-auth" }
+androidx-credentials = { module = "androidx.credentials:credentials", version.ref = "credentials" }
+androidx-credentials-play-services-auth = { module = "androidx.credentials:credentials-play-services-auth", version.ref = "credentialsPlayServicesAuth" }
+androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastorePreferences"}
+google-firebase-auth = { module = "com.google.firebase:firebase-auth" }
+googleid = { module = "com.google.android.libraries.identity.googleid:googleid", version.ref = "googleid" }
+
 play-services-location = { module = "com.google.android.gms:play-services-location", name = "play-services-location" ,version.ref = "play-services-location" }
 play-services-maps = { module = "com.google.android.gms:play-services-maps", name = "play-services-maps" ,version.ref = "play-services-maps" }
 work-runtime-ktx = { module = "androidx.work:work-runtime-ktx", name = "work-runtime-ktx" ,version.ref = "work-runtime-ktx" }

@@ -23,7 +23,7 @@ android {
         minSdk = 24
         targetSdk = 36
 
-        versionCode = 6
+        versionCode = 1
         versionName = "1.0"
 
         testInstrumentationRunner =
@@ -101,11 +101,18 @@ dependencies {
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.messaging)
     implementation(libs.firebase.firestore)
-
+    // Credential Manager
     implementation(libs.play.services.auth)
+    implementation(libs.firebase.bom)
+    implementation(libs.google.firebase.auth)
+    implementation(libs.googleid)
+    implementation(libs.androidx.credentials)
+    implementation(libs.androidx.credentials.play.services.auth)
+
     implementation(libs.play.services.location)
     implementation(libs.play.services.maps)
     implementation(libs.work.runtime.ktx)
+
 
     implementation(libs.accompanist.permissions)
     coreLibraryDesugaring(libs.desugar)
@@ -126,6 +133,7 @@ dependencies {
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.paperdb)
+    implementation(libs.androidx.compose.material.icons.extended)
 
 
 }
